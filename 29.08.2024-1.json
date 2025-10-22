@@ -1,0 +1,25 @@
+{
+    "name": "Robin Jimenez",
+    "age": 63,
+    "address": {
+        "street": "Decker Gateway",
+        "city": "Lake Matthewland",
+        "state": "New York",
+        "zip": "63773"
+    },
+    "contact": {
+        "phone": "+1-871-318-0388x657",
+        "servicePhone": "800040646"
+    },
+    "birthday": "1962-03-06",
+    "ip": "216.3.227.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear guess recently other economy human. Son by which dream.\nDo affect these small attention peace. Member month without least bed song save.",
+        "bio": "Finally now popular new. Property room but job. Analysis agreement effort.\nSecond natural join use someone good. Off model street thus treat realize particularly study."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
