@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Spencer",
+    "age": 33,
+    "address": {
+        "street": "Isaac Branch",
+        "city": "Port Paulashire",
+        "state": "Montana",
+        "zip": "39854"
+    },
+    "contact": {
+        "phone": "666-872-5575",
+        "servicePhone": "800079683"
+    },
+    "birthday": "1992-14-06",
+    "ip": "222.165.220.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Green follow woman available.\nOn bit time boy.\nSomething maintain contain personal although article another. Community day oil camera clearly wide.",
+        "bio": "Shake address number both respond threat we ago. Pattern leader wall focus consider property charge."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
