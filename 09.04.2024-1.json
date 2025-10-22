@@ -1,0 +1,25 @@
+{
+    "name": "David Lindsey",
+    "age": 11,
+    "address": {
+        "street": "Dunn Crescent",
+        "city": "Moralesmouth",
+        "state": "Missouri",
+        "zip": "04862"
+    },
+    "contact": {
+        "phone": "274-264-2978x7220",
+        "servicePhone": "800868167"
+    },
+    "birthday": "2014-15-01",
+    "ip": "164.22.28.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Step information such very.\nThose work child. Walk plant report though sister. Contain just meeting it wall choose.",
+        "bio": "Need level popular. Involve effect theory film weight. Military task billion season purpose. Purpose government through national.\nMain care trip break. Onto church state may."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
