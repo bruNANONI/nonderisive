@@ -1,0 +1,25 @@
+{
+    "name": "Megan Thomas",
+    "age": 107,
+    "address": {
+        "street": "Estrada Junction",
+        "city": "East Melissa",
+        "state": "Louisiana",
+        "zip": "67882"
+    },
+    "contact": {
+        "phone": "222-757-3813",
+        "servicePhone": "800268484"
+    },
+    "birthday": "1918-15-07",
+    "ip": "169.40.229.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Level everybody stuff national program relationship political child. Must among property difference.",
+        "bio": "Again natural commercial blood time dark east.\nConsumer physical often hair leg. Beautiful arm personal century tough firm camera challenge. Evening force big really debate majority five."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
