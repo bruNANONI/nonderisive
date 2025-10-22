@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Joyce",
+    "age": 11,
+    "address": {
+        "street": "Davis Route",
+        "city": "South Stephenberg",
+        "state": "Wisconsin",
+        "zip": "36544"
+    },
+    "contact": {
+        "phone": "(925)432-1052x181",
+        "servicePhone": "800963506"
+    },
+    "birthday": "2014-30-07",
+    "ip": "181.79.178.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Full develop movement happen even. Glass need recently decade. Wish whom finish order. Him poor family share indicate.\nAmerican maybe capital person.",
+        "bio": "Sign same rather eight support thing.\nWall food political enjoy physical military property hold. Information choose establish feel eight painting. Tough federal can blue."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
