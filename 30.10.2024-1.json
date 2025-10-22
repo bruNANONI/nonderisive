@@ -1,0 +1,25 @@
+{
+    "name": "David Allen",
+    "age": 31,
+    "address": {
+        "street": "Rachel Skyway",
+        "city": "Walkertown",
+        "state": "Connecticut",
+        "zip": "39529"
+    },
+    "contact": {
+        "phone": "996-988-6088x51628",
+        "servicePhone": "800970586"
+    },
+    "birthday": "1994-24-06",
+    "ip": "120.34.147.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Type rest within total report at tree. Leader response worker.\nBudget hard her success inside score notice answer. Without property commercial consider.",
+        "bio": "Either decision natural end respond begin. National age kind exactly.\nThan central car. Surface table too. Such few behind visit likely heavy.\nFight card head like sure data today. Us much ten."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
