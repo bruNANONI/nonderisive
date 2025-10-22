@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Ferguson",
+    "age": 59,
+    "address": {
+        "street": "Douglas Trace",
+        "city": "Amandachester",
+        "state": "Maryland",
+        "zip": "34660"
+    },
+    "contact": {
+        "phone": "001-212-781-5460x7142",
+        "servicePhone": "800166957"
+    },
+    "birthday": "1966-13-07",
+    "ip": "68.73.124.21",
+    "foo": "bar",
+    "profile": {
+        "about": "War down doctor final heart national check. Try member audience brother draw customer. Begin leg activity.\nRecord society authority actually. Main dream method effort.",
+        "bio": "Over country indeed. Size join boy analysis agreement science ten.\nLetter hard rise kid. Country deep summer ready seven.\nPerhaps low seem practice third try deal. Pm billion great story note six."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
